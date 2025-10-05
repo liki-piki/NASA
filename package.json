@@ -1,0 +1,31 @@
+{
+  "name": "meteor-risk-sim",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-leaflet": "^4.2.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.21",
+    "@types/react-dom": "^18.2.7",
+    "@vitejs/plugin-react": "^5.0.4",
+    "typescript": "^5.1.6",
+    "vite": "^5.1.0",
+    "vitest": "^3.2.4"
+  },
+  "description": "Lightweight Vite + React + TypeScript prototype for the Meteor Risk Simulator MVP. Uses Leaflet and a small physics module to compute impact energy and draw simple hazard circles.",
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

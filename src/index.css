@@ -1,0 +1,80 @@
+.app{display:flex;flex-direction:column;height:100vh}
+:root{
+  --sidebar-width: 360px;
+  /* Gen Z vibrant palette */
+  --brand-900: #0b1222;
+  --brand-700: #0f2340;
+  --accent-600: #ff6bcb; /* neon pink */
+  --accent-500: #7a7aff; /* neon purple */
+  --accent-400: #59ffd1; /* aqua */
+  --glass: rgba(255,255,255,0.06);
+  --card-bg: linear-gradient(135deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+}
+html,body,#root{height:100%;}
+.header{background:linear-gradient(90deg,#151026, #0b0f1d);color:white;padding:18px 20px;display:flex;align-items:center;justify-content:space-between}
+.header h1{margin:0;font-family:'Space Grotesk', 'Outfit', system-ui, sans-serif;font-weight:700;letter-spacing:0.6px;background:linear-gradient(90deg,var(--accent-500),var(--accent-600));-webkit-background-clip:text;background-clip:text;color:transparent;font-size:20px}
+.header .subtitle{opacity:0.85;font-size:13px;margin-left:12px;font-family:'Outfit',sans-serif}
+.main{display:flex;flex:1}
+.sidebar{width:var(--sidebar-width);padding:14px;border-right:1px solid rgba(255,255,255,0.04);overflow:auto;transition:width 220ms cubic-bezier(.2,.9,.3,1), opacity 200ms}
+.sidebar.closed{width:0;opacity:0;pointer-events:none}
+.mapwrap{flex:1;height:100%}
+.form label{display:block;margin-bottom:8px}
+.form input{width:100%;padding:6px;margin-top:4px}
+.form button{margin-top:8px;padding:8px 12px}
+.toggle-btn{background:linear-gradient(90deg,var(--accent-500),var(--accent-600));color:white;padding:10px 14px;border-radius:12px;font-weight:700;border:0;box-shadow:0 6px 18px rgba(122,122,255,0.12)}
+.card{background:var(--card-bg);backdrop-filter: blur(6px);border-radius:14px;padding:14px;margin-top:12px;box-shadow:0 12px 30px rgba(10,8,24,0.45);border:1px solid rgba(255,255,255,0.03)}
+.card h4{margin:0 0 8px 0}
+.results .result-row{margin-bottom:8px}
+.legend .swatch{display:inline-block;width:14px;height:12px;margin-right:8px;border-radius:2px}
+
+/* small map control button (could be expanded) */
+.map-control{position:absolute;right:12px;top:72px;z-index:4000}
+
+/* Age-based UI modes */
+.sidebar.age-child { font-size: 18px; }
+.sidebar.age-child .card { padding:16px }
+.sidebar.age-child .form input { font-size:18px; padding:10px }
+.sidebar.age-child .child-explain { color:#073b4c; font-weight:600; margin-top:6px }
+
+.sidebar.age-teen { font-size:16px }
+.sidebar.age-adult { font-size:14px }
+.sidebar.age-expert { font-size:13px }
+.expert-explain{font-size:12px;color:#444;margin-top:6px}
+
+.scenario-history ul{list-style:none;padding:0;margin:0}
+.scenario-history li{padding:6px 0;border-bottom:1px solid #eee}
+.scenario-history .row{display:flex;justify-content:space-between;align-items:center}
+.scenario-history .meta{line-height:1}
+.scenario-history .actions button{margin-left:6px}
+
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:18px;background:linear-gradient(90deg,var(--accent-600),var(--accent-500));color:white;padding:8px 12px;border-radius:10px;z-index:9999;box-shadow:0 8px 24px rgba(122,122,255,0.12)}
+
+/* Buttons */
+button{background:var(--brand-700);color:white;border:0;padding:8px 10px;border-radius:8px;cursor:pointer}
+.header .secondary{color:white;border:1px solid rgba(255,255,255,0.12);background:transparent;padding:8px 10px;border-radius:10px}
+.header .secondary:hover{background:rgba(255,255,255,0.04)}
+
+/* Gen Z buttons */
+button{background:linear-gradient(90deg,var(--accent-500),var(--accent-600));color:white;border:0;padding:10px 12px;border-radius:10px;cursor:pointer;font-weight:700}
+button.secondary{background:transparent;color:var(--accent-500);border:1px solid rgba(122,122,255,0.14);padding:8px 10px;border-radius:10px}
+
+/* Ensure header secondary buttons are visible on dark header */
+.header .secondary{color:white;border:1px solid rgba(255,255,255,0.12);background:transparent;padding:8px 10px;border-radius:10px}
+.header .secondary:hover{background:rgba(255,255,255,0.04)}
+
+/* Instructions modal */
+.instructions-overlay{position:fixed;inset:0;background:linear-gradient(180deg, rgba(11,37,69,0.6), rgba(11,37,69,0.85));display:flex;align-items:center;justify-content:center;z-index:9998}
+.instructions{width:min(900px,95%);max-height:90vh;overflow:auto;padding:18px}
+.instructions h2{margin:0 0 8px 0}
+.instructions section{margin-top:12px}
+
+
+/* Legend tweaks */
+.legend{display:block}
+.legend div{display:flex;align-items:center;margin-bottom:6px}
+.legend .swatch{width:18px;height:12px;border-radius:3px;margin-right:8px}
+
+
+
+
+
